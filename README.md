@@ -8,6 +8,8 @@
 
 I'm a solo builder from İstanbul. I build software for animals and the people who look after them, and I make small mobile games on the side.
 
+I build with **Claude Code**: Claude writes most of the code; I decide what gets built, how it should work and when it's ready to ship. Written decisions and a large test suite keep it honest.
+
 ## 🔢 Under the hood
 
 <table>
@@ -110,7 +112,7 @@ Most of my work lives in private repositories, so these numbers say more than my
 <details>
 <summary>🇹🇷 Türkçe</summary>
 
-Merhaba, ben Tarkan. İstanbul'dan, hayvanlar ve onlara bakan insanlar için yazılım geliştiriyorum. **Echos**, kayıp ve bulunan sokak ve evcil hayvanları mahalle mahalle buluşturan ücretsiz ve reklamsız bir radar. **Echos Asistan** ise sahiplendiğin dostun için: sağlık karnesi, aşı takvimi ve hatırlatmalar, mama ve gider defteri, veterinerlerin ve QR künyesi. İki uygulama da Aralık 2026'dan beri App Store ve Google Play'de. Boş zamanlarımda küçük mobil oyunlar yapıyorum.
+Merhaba, ben Tarkan. İstanbul'dan, hayvanlar ve onlara bakan insanlar için yazılım geliştiriyorum. **Echos**, kayıp ve bulunan sokak ve evcil hayvanları mahalle mahalle buluşturan ücretsiz ve reklamsız bir radar. **Echos Asistan** ise sahiplendiğin dostun için: sağlık karnesi, aşı takvimi ve hatırlatmalar, mama ve gider defteri, veterinerlerin ve QR künyesi. İki uygulama da Aralık 2026'dan beri App Store ve Google Play'de. Uygulamaları Claude Code ile geliştiriyorum: kodun büyük kısmını Claude yazıyor; ne yapılacağına, nasıl çalışacağına ve ne zaman yayına hazır olduğuna ben karar veriyorum. Boş zamanlarımda küçük mobil oyunlar yapıyorum.
 
 📲 [echos.com.tr/indir](https://www.echos.com.tr/indir) · 🌐 [echos.com.tr](https://www.echos.com.tr) · [echos.com.tr/asistan](https://www.echos.com.tr/asistan)
 
