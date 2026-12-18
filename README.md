@@ -15,12 +15,12 @@ I build with **Claude Code**: Claude writes most of the code; I decide what gets
 <table>
   <tr>
     <td align="center" width="33%"><h3>2 products · 4 apps</h3>Echos (web + mobile), Echos Asistan<br/>and an admin app, all on one<br/>Supabase/Postgres database</td>
-    <td align="center" width="33%"><h3>~17,000</h3>automated tests<br/>unit · widget · integration · end-to-end</td>
-    <td align="center" width="33%"><h3>660</h3>database migrations</td>
+    <td align="center" width="33%"><h3>17,500+</h3>automated tests<br/>unit · widget · integration · end-to-end</td>
+    <td align="center" width="33%"><h3>680+</h3>database migrations</td>
   </tr>
   <tr>
     <td align="center"><h3>~625k</h3>lines of Dart and TypeScript<br/>~357k app code · ~268k tests</td>
-    <td align="center"><h3>440+</h3>written design decisions</td>
+    <td align="center"><h3>450+</h3>written design decisions</td>
     <td align="center"><h3>6,200+</h3>contributions since July 2026<br/>across all projects</td>
   </tr>
 </table>
